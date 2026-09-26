@@ -1,4 +1,5 @@
 #include <algorithm>
+#include <cstdlib>
 
 #include "html.h"
 #include "html_tag.h"

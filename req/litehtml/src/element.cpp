@@ -7,6 +7,8 @@
 #include "render_table.h"
 #include "el_before_after.h"
 
+#include <cstdlib>
+
 namespace litehtml
 {
 

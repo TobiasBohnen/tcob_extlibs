@@ -1,3 +1,5 @@
+#include <cstdlib>
+
 #include "html.h"
 #include "table.h"
 #include "element.h"
