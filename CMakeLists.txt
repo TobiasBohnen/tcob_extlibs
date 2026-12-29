@@ -30,12 +30,12 @@ list(APPEND TCOB_EXTLIBS_DEFINES PHYSFS_STATIC)
 list(APPEND TCOB_EXTLIBS_SRCFILES ${CMAKE_CURRENT_SOURCE_DIR}/req/miniz/miniz.c)
 list(APPEND TCOB_EXTLIBS_INCDIRS ${CMAKE_CURRENT_SOURCE_DIR}/req/miniz/)
 
-# utf8proc @2.11.3 https://github.com/JuliaStrings/utf8proc
+# utf8proc @2.12.0 https://github.com/JuliaStrings/utf8proc
 list(APPEND TCOB_EXTLIBS_SRCFILES ${CMAKE_CURRENT_SOURCE_DIR}/req/utf8proc/utf8proc.c)
 list(APPEND TCOB_EXTLIBS_INCDIRS ${CMAKE_CURRENT_SOURCE_DIR}/req/utf8proc/)
 list(APPEND TCOB_EXTLIBS_DEFINES UTF8PROC_STATIC)
 
-# earcut https://github.com/mapbox/earcut.hpp
+# earcut @3.2.5 https://github.com/mapbox/earcut.hpp
 list(APPEND TCOB_EXTLIBS_INCDIRS ${CMAKE_CURRENT_SOURCE_DIR}/req/earcut/)
 
 # clipper2 @2.0.1 https://github.com/AngusJohnson/Clipper2
